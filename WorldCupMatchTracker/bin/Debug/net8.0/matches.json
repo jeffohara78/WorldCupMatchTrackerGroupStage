@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 1001,
+    "HomeTeam": "Austria",
+    "AwayTeam": "Argentina",
+    "GroupName": "J",
+    "Stadium": "Cowboy\u0027s Stadium",
+    "MatchDate": "06/22/2026",
+    "MatchTime": "10:00 AM",
+    "Status": "Completed",
+    "Winner": "Argentina",
+    "HomeScore": 0,
+    "AwayScore": 2,
+    "DateAdded": "2026-06-22T15:24:10.809057-07:00"
+  },
+  {
+    "Id": 1002,
+    "HomeTeam": "USA",
+    "AwayTeam": "Australia",
+    "GroupName": "Group D",
+    "Stadium": "Seattle Stadium",
+    "MatchDate": "6/19/2026",
+    "MatchTime": "2:00 PM",
+    "Status": "Completed",
+    "Winner": "USA",
+    "HomeScore": 2,
+    "AwayScore": 0,
+    "DateAdded": "2026-06-22T15:35:12.7104008-07:00"
+  },
+  {
+    "Id": 1003,
+    "HomeTeam": "USA",
+    "AwayTeam": "Paraguay",
+    "GroupName": "Group D",
+    "Stadium": "Los Angeles Inglewood Stadium",
+    "MatchDate": "6/12/2026",
+    "MatchTime": "3:00PM",
+    "Status": "Completed",
+    "Winner": "USA",
+    "HomeScore": 4,
+    "AwayScore": 1,
+    "DateAdded": "2026-06-22T15:36:54.5374543-07:00"
+  },
+  {
+    "Id": 1004,
+    "HomeTeam": "Turkey",
+    "AwayTeam": "USA",
+    "GroupName": "Group D",
+    "Stadium": "Los Angeles Inglewood Stadium",
+    "MatchDate": "6/25/2026",
+    "MatchTime": "4:00PM",
+    "Status": "Scheduled",
+    "Winner": "Not decided yet",
+    "HomeScore": 0,
+    "AwayScore": 0,
+    "DateAdded": "2026-06-22T15:38:23.7296475-07:00"
+  }
+]

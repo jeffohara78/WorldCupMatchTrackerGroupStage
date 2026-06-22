@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\WorldCupMatchTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\WorldCupMatchTracker.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\WorldCupMatchTracker.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\WorldCupMatchTracker.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\bin\Debug\net8.0\WorldCupMatchTracker.exe
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\bin\Debug\net8.0\WorldCupMatchTracker.deps.json
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\bin\Debug\net8.0\WorldCupMatchTracker.runtimeconfig.json
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\bin\Debug\net8.0\WorldCupMatchTracker.dll
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\bin\Debug\net8.0\WorldCupMatchTracker.pdb
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\WorldCupMatchTracker.dll
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\refint\WorldCupMatchTracker.dll
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\WorldCupMatchTracker.pdb
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\WorldCupMatchTracker.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\WorldCupMatchTracker\WorldCupMatchTracker\obj\Debug\net8.0\ref\WorldCupMatchTracker.dll
